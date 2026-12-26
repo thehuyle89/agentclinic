@@ -11,7 +11,7 @@ export default function Header() {
         {" | "}
         <Link href="/book">Book</Link>
         {" | "}
-        <Link href="/staff">Staff</Link>
+        <Link href="/staff">Staff Dashboard</Link>
       </nav>
     </header>
   );

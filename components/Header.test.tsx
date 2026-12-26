@@ -23,8 +23,8 @@ describe("Header", () => {
     expect(screen.getByRole("link", { name: "Book" }).getAttribute("href")).toBe("/book");
   });
 
-  it("renders a link to the staff bookings view", () => {
+  it("renders a link to the staff dashboard", () => {
     render(<Header />);
-    expect(screen.getByRole("link", { name: "Staff" }).getAttribute("href")).toBe("/staff");
+    expect(screen.getByRole("link", { name: "Staff Dashboard" }).getAttribute("href")).toBe("/staff");
   });
 });
