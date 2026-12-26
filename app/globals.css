@@ -1,19 +1,29 @@
+@import "@picocss/pico/css/pico.min.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, sans-serif;
 }
 
 .site-header {
-  padding: 1rem 2rem;
+  padding: 1rem 5vw;
   border-bottom: 1px solid #e2e2e2;
 }
 
 .site-main {
-  padding: 2rem;
+  padding: 2rem 5vw;
+  max-width: 60rem;
+  margin: 0 auto;
 }
 
 .site-footer {
-  padding: 1rem 2rem;
+  padding: 1rem 5vw;
   border-top: 1px solid #e2e2e2;
   font-size: 0.875rem;
   color: #666;
