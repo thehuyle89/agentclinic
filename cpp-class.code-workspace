@@ -1,0 +1,77 @@
+{
+	"folders": [
+		{
+			"path": "../../cpp-class"
+		},
+		{
+			"path": "../../cpp-intro"
+		},
+		{
+			"path": "../../cpp-std"
+		},
+		{
+			"path": "../../cpp-memory"
+		},
+		{
+			"path": "../../cpp-heapMemory"
+		},
+		{
+			"path": "../../cpp-heapPuzzles"
+		},
+		{
+			"path": "../../cpp-ctor/ex1"
+		},
+		{
+			"path": "../../cpp-ctor/ex2"
+		},
+		{
+			"path": "../../cpp-cctor"
+		},
+		{
+			"path": "../../cpp-class/arrays/ex1"
+		},
+		{
+			"path": "../../cpp-memory2"
+		},
+		{
+			"path": "../../Desktop/Feast"
+		},
+		{
+			"path": "../../cpp-vector/ex1"
+		},
+		{
+			"path": "../../cpp-vector"
+		},
+		{
+			"path": "../../cpp-tower"
+		},
+		{
+			"path": "../../cpp-templates"
+		},
+		{
+			"path": "../../cpp-inheritance"
+		},
+		{
+			"path": "../../cpp-tower2"
+		},
+		{
+			"path": "../../linked-memory"
+		},
+		{
+			"path": "../../cpp-class/arrays"
+		},
+		{
+			"path": "../../queue"
+		},
+		{
+			"path": "../../stack"
+		},
+		{
+			"path": "../../OOP-Java"
+		},
+		{
+			"path": "../../DSA-Java"
+		}
+	],
+	"settings": {}
+}
