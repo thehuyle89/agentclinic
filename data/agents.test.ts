@@ -8,6 +8,17 @@ describe("agents seed data", () => {
     expect(agents).toHaveLength(5);
   });
 
+  it("gives every agent a non-empty id", () => {
+    for (const agent of agents) {
+      expect(agent.id.length).toBeGreaterThan(0);
+    }
+  });
+
+  it("gives every agent a unique id", () => {
+    const ids = agents.map((agent) => agent.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
   it("gives every agent a non-empty name", () => {
     for (const agent of agents) {
       expect(agent.name).toEqual(expect.any(String));
